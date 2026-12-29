@@ -1,0 +1,45 @@
+/* Dialogs */
+dialog {
+  width: min(460px, 93%);
+  border: 0;
+  border-radius: 20px;
+  color: inherit;
+  padding: 26px;
+}
+dialog::backdrop {
+  background: #09251f70;
+}
+dialog button,
+dialog input,
+label {
+  margin-top: 16px;
+}
+dialog input[type="file"],
+input[type="search"] {
+  max-width: 100%;
+  width: 100%;
+}
+dialog .more button {
+  margin: 0;
+}
+label {
+  cursor: pointer;
+}
+input[type="checkbox"] {
+  accent-color: #10634e;
+  width: 20px;
+  height: 20px;
+  margin: 0;
+}
+a {
+  color: #10634e;
+}
+#error {
+  color: #bc3838;
+}
+.empty {
+  padding: 26px 0;
+}
+nav {
+  gap: 3px;
+}

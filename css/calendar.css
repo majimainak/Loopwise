@@ -1,0 +1,51 @@
+/* Calendar */
+.calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+  text-align: center;
+  margin-top: 25px;
+}
+.calendar b {
+  font-size: 13px;
+  color: #647772;
+  padding: 8px 0;
+}
+.calendar button {
+  height: 66px;
+  background: #f6f9f7;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  gap: 6px;
+  border-color: transparent;
+}
+.calendar button.today {
+  border-color: #107454;
+}
+.calendar button[aria-pressed="true"] {
+  background: #124737;
+  color: white;
+}
+.calendar span {
+  height: 7px;
+  display: flex;
+  gap: 2px;
+}
+i.paid,
+i.forecast {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #38b891;
+}
+i.forecast {
+  background: #ed9633;
+}
+.legend {
+  margin-top: 22px;
+  font-size: 14px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}

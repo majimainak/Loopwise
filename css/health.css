@@ -1,0 +1,54 @@
+/* Health */
+.health {
+  padding: 0;
+  overflow: hidden;
+}
+.healthBtn {
+  border: none;
+  width: 100%;
+  justify-content: flex-start;
+  text-align: left;
+  gap: 22px;
+  padding: 19px 24px;
+  background: linear-gradient(110deg, #fff 60%, #effbe9);
+}
+.healthBtn small {
+  font-weight: 400;
+}
+.how {
+  color: #137459;
+  display: block;
+  margin-top: 7px;
+}
+.ring {
+  width: 92px;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  background: conic-gradient(#188063 var(--score), #e1eee9 0);
+  border-radius: 100%;
+  flex: none;
+}
+.ring strong {
+  display: grid;
+  place-items: center;
+  background: white;
+  width: 82%;
+  height: 82%;
+  border-radius: 100%;
+  font-size: 30px;
+}
+.risk {
+  padding: 14px;
+  background: #fff6e8;
+  border-radius: 14px;
+  margin-top: 15px;
+}
+.risk p {
+  font-size: 15px;
+  color: #703e10;
+  margin-top: 14px;
+}
+.risk small {
+  color: #58584b;
+}

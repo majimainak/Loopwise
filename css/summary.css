@@ -1,0 +1,35 @@
+/* Summary */
+body {
+  background: #f3f7f5;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+}
+section {
+  box-shadow: 0 5px 16px #103e3605;
+}
+.stack {
+  display: grid;
+  gap: 18px;
+  min-width: 0;
+}
+.actions,
+.report,
+.legend {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.report {
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  background: #e0f5e8;
+  border: 1px solid #b6dec7;
+  border-radius: 16px;
+  color: #174d3d;
+}
+.report div {
+  margin-right: auto;
+}
+.report small {
+  color: #335e51;
+}

@@ -1,0 +1,42 @@
+body {font-family: "Segoe UI", Arial, sans-serif;}
+.accountActions {display:flex; gap:10px;}
+.home {grid-template-columns:minmax(0,1.65fr) minmax(380px,1fr);}
+.home .lab {
+  display:flex;
+  flex-direction:column;
+  align-self:stretch;
+  padding:23px;
+  background: #f1faee;
+  margin:0;
+}
+.lab .more h2 {font-size:20px;}
+.lab .result {flex:1; display:flex; flex-direction:column; justify-content:center; align-items:flex-start; font-size:15px;}
+.lab .actions button {flex:1;}
+.lab .link, .quick button {font-size:14px;}
+.home .hero {background:radial-gradient(ellipse at top right,#1b5f4c,#083a31 73%);}
+select {appearance:none; padding-right:32px; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m3 6 5 5 5-5' fill='none' stroke='%23809d93' stroke-width='2'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-size:16px; background-position:right 9px center;}
+.home .stack {min-width:0;}
+footer {text-align:center; color:#536861; font-size:14px; padding:0 0 32px;}
+main {padding-bottom:36px;}
+button:focus-visible {outline:3px solid #24a582; outline-offset:2px;}
+@media(max-width:1000px){
+  .home {grid-template-columns:minmax(0,1.4fr) minmax(345px,1fr);}
+  .home .lab {padding:16px;}
+}
+@media(max-width:840px){
+  .home {grid-template-columns:minmax(0,1fr);}
+  .home .lab {grid-row:1;}
+  .home .hero {grid-row:2;}
+  .grid.home > .stack {display:flex;flex-direction:column;}
+  .grid.home .stack > section {width:100%;}
+  footer {padding-bottom:115px;}
+  .accountActions {gap:6px;}
+  .accountActions button {font-size:14px;}
+}
+@media(max-width:530px){
+  .head {gap:10px;}
+  .accountActions {width:100%;justify-content:space-between;}
+  .accountActions button {flex:1;}
+  .lab .quick button {font-size:13px;}
+  .home .lab .result {font-size:14px;}
+}

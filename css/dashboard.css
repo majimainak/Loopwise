@@ -1,0 +1,158 @@
+/* Dashboard */
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.75fr) minmax(350px, 1fr);
+  gap: 22px;
+  align-items: start;
+}
+section {
+  padding: 24px;
+  background: white;
+  border: 1px solid #e2e9e6;
+  border-radius: 20px;
+  box-shadow: 0 3px 7px #19382d04;
+  min-width: 0;
+}
+.hero {
+  background: linear-gradient(115deg, #0b352f, #125244);
+  color: white;
+  border: none;
+  position: relative;
+  padding: 26px 30px;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.hero small,
+.hero p {
+  color: #c3dcd4;
+  margin: 0;
+}
+.hero select {
+  color: white;
+  background-color: #ffffff0e;
+  border-color: #ffffff35;
+}
+.hero option {
+  color: #123;
+}
+.big {
+  font-size: 44px;
+  letter-spacing: -1.8px;
+  font-weight: 600;
+  margin: 6px 0;
+}
+.plot {
+  width: 100%;
+  height: 128px;
+  overflow: visible;
+  margin-top: 8px;
+}
+.axis {
+  font-size: 13px;
+  color: #c6ddd4;
+}
+.stats {
+  border-top: 1px solid #ffffff30;
+  margin-top: 21px;
+  padding-top: 18px;
+  display: flex;
+  gap: 12%;
+}
+.stats b {
+  display: block;
+  margin-top: 5px;
+  font-size: 21px;
+}
+.link {
+  padding: 5px 0;
+  color: #137459;
+}
+.more {
+  margin-bottom: 12px;
+}
+.row {
+  padding: 16px 0;
+  border-bottom: 1px solid #edf0ef;
+  width: 100%;
+  text-align: left;
+  border-radius: 0;
+  border-width: 0 0 1px;
+  font-size: 16px;
+  font-weight: 400;
+}
+.row:last-child {
+  border: none;
+  padding-bottom: 4px;
+}
+.end {
+  text-align: right;
+  white-space: nowrap;
+}
+.logo,
+.symbol {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  flex: none;
+  font-size: 22px;
+  font-weight: bold;
+}
+.cell {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: #e5f7ed;
+  color: #157450;
+  padding: 6px 10px;
+  font-size: 13px;
+  border-radius: 20px;
+  font-weight: 500;
+}
+.warn {
+  background: #fff1de;
+  color: #9c5508;
+}
+.red {
+  background: #ffeded;
+  color: #c43935;
+}
+.table {
+  display: grid;
+  grid-template-columns: 2fr 1.2fr 1fr 1fr;
+}
+.labels {
+  font-size: 13px;
+  color: #697a74;
+  padding: 14px 0;
+}
+.notice {
+  align-items: start;
+  justify-content: start;
+  padding: 19px 0;
+}
+.notice small {
+  line-height: 1.55;
+}
+.symbol {
+  border-radius: 50%;
+}
+select {
+  appearance: none;
+  padding: 9px 34px 9px 12px;
+  background-image:
+    linear-gradient(45deg, transparent 50%, currentColor 50%),
+    linear-gradient(135deg, currentColor 50%, transparent 50%);
+  background-size: 5px 5px;
+  background-position:
+    calc(100% - 16px) 52%,
+    calc(100% - 11px) 52%;
+  background-repeat: no-repeat;
+}
